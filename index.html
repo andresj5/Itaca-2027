@@ -472,7 +472,7 @@
     const password = document.getElementById("loginPass").value;
     document.getElementById("loginError").textContent = "";
     const { error } = await sb.auth.signInWithPassword({ email, password });
-    if (error) document.getElementById("loginError").textContent = "Credenciales incorrectas o error de conexión.";
+    if (error) document.getElementById("loginError").textContent = error.message;
   });
 
   document.getElementById("btnLogout").addEventListener("click", async () => {
