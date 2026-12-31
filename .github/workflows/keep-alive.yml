@@ -9,6 +9,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping Supabase
-- name: Ping Supabase
        run: curl -s -f "https://igcvhnactmhtvppuzenl.supabase.co/rest/v1/" -H "apikey: sb_publishable_Xhno6TnhvmGK-ItV6OvgiA_FIRgCM01"
 
