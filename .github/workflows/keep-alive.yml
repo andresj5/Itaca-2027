@@ -11,5 +11,5 @@ jobs:
       - name: Ping Supabase
         run: |
           curl -s -f "https://igcvhnactmhtvppuzenl.supabase.co/rest/v1/habits?select=id&limit=1" \
-            -H "apikey: TU_PUBLISHABLE_KEY" \
-            -H "Authorization: Bearer TU_PUBLISHABLE_KEY"
+            -H "apikey: sb_publishable_Xhno6TnhvmGK-ItV6OvgiA_FIRgCMO1" \
+
